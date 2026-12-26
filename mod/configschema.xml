@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<ConfigSchema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sonicretro.org">
+  <Groups>
+    <Group name="General">
+      <Property name="ToggleKey" type="ToggleKeyEnum" defaultvalue="K" display="Toggle key" alwaysinclude="true">
+        <HelpText>Keyboard key that shows or hides the kill planes.</HelpText>
+      </Property>
+      <Property name="ToggleButton" type="ToggleButtonEnum" defaultvalue="None" display="Toggle controller button" alwaysinclude="true">
+        <HelpText>Controller button that shows or hides the kill planes. Debug Mode already uses C and Z.</HelpText>
+      </Property>
+      <Property name="EnabledAtStart" type="bool" defaultvalue="False" display="Show kill planes at startup" alwaysinclude="true">
+        <HelpText>Show the kill planes as soon as the game starts.</HelpText>
+      </Property>
+      <Property name="ShowMessage" type="bool" defaultvalue="True" display="Show ON/OFF message" alwaysinclude="true">
+        <HelpText>Show a short message on screen when toggling.</HelpText>
+      </Property>
+    </Group>
+  </Groups>
+  <Enums>
+    <Enum name="ToggleKeyEnum">
+      <EnumMember name="None" />
+      <EnumMember name="A" />
+      <EnumMember name="B" />
+      <EnumMember name="C" />
+      <EnumMember name="D" />
+      <EnumMember name="E" />
+      <EnumMember name="F" />
+      <EnumMember name="G" />
+      <EnumMember name="H" />
+      <EnumMember name="I" />
+      <EnumMember name="J" />
+      <EnumMember name="K" />
+      <EnumMember name="L" />
+      <EnumMember name="M" />
+      <EnumMember name="N" />
+      <EnumMember name="O" />
+      <EnumMember name="P" />
+      <EnumMember name="Q" />
+      <EnumMember name="R" />
+      <EnumMember name="S" />
+      <EnumMember name="T" />
+      <EnumMember name="U" />
+      <EnumMember name="V" />
+      <EnumMember name="W" />
+      <EnumMember name="X" />
+      <EnumMember name="Y" />
+      <EnumMember name="Z" />
+      <EnumMember name="F1" />
+      <EnumMember name="F2" />
+      <EnumMember name="F3" />
+      <EnumMember name="F4" />
+      <EnumMember name="F5" />
+      <EnumMember name="F6" />
+      <EnumMember name="F7" />
+      <EnumMember name="F8" />
+      <EnumMember name="F9" />
+      <EnumMember name="F10" />
+      <EnumMember name="F11" />
+      <EnumMember name="F12" />
+    </Enum>
+    <Enum name="ToggleButtonEnum">
+      <EnumMember name="None" />
+      <EnumMember name="DPadUp" display="D-Pad Up" />
+      <EnumMember name="DPadDown" display="D-Pad Down" />
+      <EnumMember name="DPadLeft" display="D-Pad Left" />
+      <EnumMember name="DPadRight" display="D-Pad Right" />
+      <EnumMember name="C" />
+      <EnumMember name="D" />
+      <EnumMember name="Z" />
+    </Enum>
+  </Enums>
+</ConfigSchema>

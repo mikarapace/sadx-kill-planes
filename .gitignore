@@ -1,0 +1,8 @@
+obj/
+*.dll
+*.obj
+*.lib
+*.exp
+*.pdb
+config.ini
+sadx-mod-loader/
