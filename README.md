@@ -5,7 +5,7 @@ Visible kill planes are drawn in translucent red.
 
 ## Usage
 
-1. Copy the contents of `mod/`, including the built `sadx-kill-planes.dll`, to `mods/sadx-kill-planes/` in your game folder.
+1. Download `sadx-kill-planes.zip` from the [latest release](https://github.com/mikarapace/sadx-kill-planes/releases/latest) and extract it into the `mods` folder of your game.
 2. Enable **Kill Planes Toggle** in SA Mod Manager.
 3. Press **K** in a level to toggle the kill planes.
 
@@ -35,10 +35,6 @@ build.bat sadx-mod-loader\SADXModLoader\include
 ```
 
 The DLL is written to `mod/`. If Visual Studio is installed elsewhere, edit the `vcvars32.bat` path in `build.bat`.
-
-## Status
-
-The toggle logic was tested outside the game, against a simulation of the game's memory. In-game rendering has not been confirmed yet.
 
 ## Credits
 
